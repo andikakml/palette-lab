@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg-grad" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#27272A" />
+      <stop offset="100%" stop-color="#09090B" />
+    </linearGradient>
+    <linearGradient id="blade-1" x1="13" y1="13" x2="29" y2="51" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+    <linearGradient id="blade-2" x1="13" y1="13" x2="29" y2="51" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A78BFA" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+    <linearGradient id="blade-3" x1="13" y1="13" x2="29" y2="51" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF" />
+      <stop offset="100%" stop-color="#0D9488" />
+    </linearGradient>
+    <linearGradient id="blade-4" x1="13" y1="13" x2="29" y2="51" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBBF24" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+
+  <!-- Squircle Studio Base -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg-grad)" />
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" stroke="white" stroke-opacity="0.14" stroke-width="1.5" />
+
+  <!-- Fanned Color Swatch Deck -->
+  <g transform="rotate(68 21 44)">
+    <rect x="13" y="13" width="16" height="38" rx="5.5" fill="url(#blade-4)" />
+  </g>
+  <g transform="rotate(45 21 44)">
+    <rect x="13" y="13" width="16" height="38" rx="5.5" fill="url(#blade-3)" />
+  </g>
+  <g transform="rotate(22 21 44)">
+    <rect x="13" y="13" width="16" height="38" rx="5.5" fill="url(#blade-2)" />
+  </g>
+  <rect x="13" y="13" width="16" height="38" rx="5.5" fill="url(#blade-1)" />
+
+  <!-- Studio Pivot Rivet -->
+  <circle cx="21" cy="43.5" r="3.4" fill="#FFFFFF" />
+  <circle cx="21" cy="43.5" r="1.4" fill="#18181B" />
+</svg>
